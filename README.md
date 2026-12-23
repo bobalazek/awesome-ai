@@ -206,6 +206,7 @@ This list is organized from user-facing products down to models, data, and infra
 
 - [OpenRouter](https://openrouter.ai/) - Unified API layer for routing requests across many model providers. · ☁️ hosted · 🔌 api · 🧠 routing
 - [Anannas](https://anannas.ai/) - Unified AI API gateway providing access to hundreds of models via a single endpoint. · ☁️ hosted · 🔌 api · 🧠 routing
+- [MixAI](https://imixai.xyz/) - OpenAI-compatible gateway with a public catalog of supported endpoints and prices by model and routing group. · ☁️ hosted · 🔌 api · 🧠 routing
 - [Kilo Gateway](https://kilo.ai/gateway) - OpenAI-compatible gateway with BYOK, routing, usage tracking, and provider abstraction. · ☁️ hosted · 🔌 api · 🧠 routing
 - [APIPark](https://apipark.com/) - Open-source AI gateway and API management layer for multi-model deployments. · 🔓 open-source · 🏠 self-hosted · ☁️ hosted · 🔌 api · 🧠 routing
 - [LiteLLM](https://litellm.ai/) - Universal I/O library to call any LLM provider using the OpenAI format. · 🔓 open-source · 🔌 api · 🧠 routing
