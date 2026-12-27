@@ -210,6 +210,7 @@ This list is organized from user-facing products down to models, data, and infra
 - [APIPark](https://apipark.com/) - Open-source AI gateway and API management layer for multi-model deployments. · 🔓 open-source · 🏠 self-hosted · ☁️ hosted · 🔌 api · 🧠 routing
 - [LiteLLM](https://litellm.ai/) - Universal I/O library to call any LLM provider using the OpenAI format. · 🔓 open-source · 🔌 api · 🧠 routing
 - [Portkey](https://portkey.ai/) - AI gateway and observability suite for managing prompts, caching, and retries. · ☁️ hosted · 🔌 api · 🧠 routing · 🧪 observability
+- [Routara](https://routara.ai/) - OpenAI-compatible gateway with provider failover for a fixed model and optional cross-model fallbacks. · ☁️ hosted · 🔌 api · 🧠 routing
 
 ### 🔌 Protocols and interoperability
 
