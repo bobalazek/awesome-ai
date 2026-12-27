@@ -341,6 +341,7 @@ This list is organized from user-facing products down to models, data, and infra
 - [DeepInfra](https://deepinfra.com/) - Inference platform for language, embeddings, image, video, and speech. · ☁️ hosted · 🔌 api · 📝 text · 🖼️ image · 🎬 video · 🎧 audio
 - [Together AI](https://www.together.ai/) - AI-native cloud for serving, fine-tuning, and evaluating open models. · ☁️ hosted · 🔌 api · 🪶 open-weights · 📝 text · 🖼️ image · 🎬 video · 🎧 audio
 - [Fireworks AI](https://fireworks.ai/) - Fast inference platform for open-source models and production AI workloads. · ☁️ hosted · 🔌 api · 🔓 open-source tooling · 📝 text · 🎧 audio
+- [GreenPT](https://greenpt.com/api) - OpenAI-compatible API for open-weight language models, embeddings and speech recognition with EU processing by default. · ☁️ hosted · 🔌 api · 🪶 open-weights · 📝 text · 🎧 audio
 - [Deepgram](https://deepgram.com/) - Voice AI platform for speech-to-text, text-to-speech, and real-time voice-agent orchestration through one API stack. · ☁️ hosted · 🏠 self-hosted · 🔌 api · 🎧 audio · 🗣️ voice
 - [AssemblyAI](https://www.assemblyai.com/) - Speech AI platform for streaming transcription, speech understanding, and voice-agent applications. · ☁️ hosted · 🔌 api · 🎧 audio · 🗣️ voice
 - [Soniox](https://soniox.com/) - Speech AI platform for real-time multilingual transcription, translation, speaker detection, and voice-agent workloads. · ☁️ hosted · 🔌 api · 🎧 audio · 🗣️ voice
